@@ -1,0 +1,17 @@
+name: ClinicCare source checks
+on:
+  push:
+    branches: [develop/v2.0]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JavaScript syntax
+        run: node --check clinic.js
+      - name: Run static integrity tests
+        run: node tests/source-check.mjs
