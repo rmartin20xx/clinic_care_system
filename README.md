@@ -1,4 +1,4 @@
-# ClinicCare V3.0 (portfolio demo)
+# ClinicCare V3.1 (portfolio demo)
 Development branch: develop/v2.0. Static HTML, CSS and JavaScript; no build step.
 Open index.html through GitHub Pages or a local HTTP server.
 ## Modules
@@ -37,3 +37,6 @@ On first launch, the browser creates a public fictional administrator account: a
 
 ## Phase 3 integration
 Adds encounters, doctor orders workspace, catalog services, bed occupancy, assistance, approvals, notifications, scoped search, operation restrictions, patient record tabs and filtered reports. New clinical entries require a matching open encounter. Catalog rates are optional for automated billing; existing records are retained and not retroactively billed. Load fictional sample catalog from Administration. All pricing and benefits are demo values. Document references are metadata only. Full linked sample dataset, document-specific print layouts, production access enforcement and browser QA remain pending.
+
+## V3.1 interface and checks
+Grouped role-filtered navigation, status labels, improved responsive styling and selected patient record tabs. Source integrity tests: `node --check clinic.js` and `node tests/source-check.mjs`. The GitHub Actions workflow runs on development pushes. These checks do not replace browser QA. Comprehensive linked fictional dataset and specialized document print layouts remain pending.
