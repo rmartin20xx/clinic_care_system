@@ -1,4 +1,4 @@
-# ClinicCare V2.2 (portfolio demo)
+# ClinicCare V3.0 (portfolio demo)
 Development branch: develop/v2.0. Static HTML, CSS and JavaScript; no build step.
 Open index.html through GitHub Pages or a local HTTP server.
 ## Modules
@@ -34,3 +34,6 @@ Expanded source committed. Browser and workflow QA, mobile verification, accessi
 
 ## Demo accounts
 On first launch, the browser creates a public fictional administrator account: admin / ClinicDemo2026!. Never reuse real passwords. Self-registration requires local administrator approval. Eight roles filter UI modules; account status, password changes and activity logs are stored locally. Demo passwords are salted and derived using PBKDF2 via Web Crypto. This is NOT a security boundary: local storage and session state are editable, permissions are not server-enforced, and accounts are not shared between browsers. Requires HTTPS or localhost and browser storage. Full functional testing remains pending.
+
+## Phase 3 integration
+Adds encounters, doctor orders workspace, catalog services, bed occupancy, assistance, approvals, notifications, scoped search, operation restrictions, patient record tabs and filtered reports. New clinical entries require a matching open encounter. Catalog rates are optional for automated billing; existing records are retained and not retroactively billed. Load fictional sample catalog from Administration. All pricing and benefits are demo values. Document references are metadata only. Full linked sample dataset, document-specific print layouts, production access enforcement and browser QA remain pending.
